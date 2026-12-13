@@ -1,46 +1,80 @@
-﻿<!doctype html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="utf-8" />
-    <meta name="keywords" content="Allan Cordeiro Home Page">
-    <meta name="description" content="Allan Cordeiro Home Page">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Open+Sans:wght@300&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap" rel="stylesheet">
-    <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-    
-    <script src="utils.js"></script>
-    <title>Allan Cordeiro</title>
-    
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio pessoal de Allan Cordeiro: programação, desenvolvimento de jogos e tecnologia.">
+  <meta name="theme-color" content="#101410">
+  <title>Início | Allan Cordeiro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="animate__animated animate__slideInLeft">Allan Cordeiro</header>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html">ALLAN<span>.EXE</span></a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="index.html" aria-current="page">Início</a>
+      <a href="sobre.html" >Sobre</a>
+      <a href="projetos.html" >Projetos</a>
+      <a href="escritos.html" >Escritos</a>
+      <a href="contact.html" >Contato</a>
+    </nav>
+  </div>
+</header>
+<main id="conteudo" class="container">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">[ portfólio pessoal • Curitiba, Brasil ]</div>
+      <h1>Olá, eu sou<br><span class="accent">Allan Cordeiro.</span></h1>
+      <p class="lead">Desenvolvedor e entusiasta de tecnologia. Gosto de explorar linguagens de programação, criar jogos e entender como as coisas funcionam por baixo dos panos.</p>
+      <div class="actions">
+        <a class="button primary" href="projetos.html">Ver projetos <span aria-hidden="true">↗</span></a>
+        <a class="button" href="sobre.html">Conheça minha trajetória</a>
+      </div>
+    </div>
+    <aside class="terminal" aria-label="Janela de terminal decorativa">
+      <div class="terminal-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span style="margin-left:auto">allan@portfolio: ~</span></div>
+      <div class="terminal-body">
+        <div><strong>$ whoami</strong></div>
+        <div>Allan Cordeiro</div>
+        <div><strong>$ interests</strong></div>
+        <div>C / C++ · Game Dev</div>
+        <div>Open source · Retro games</div>
+        <div><strong>$ status</strong></div>
+        <div>Always learning<span class="cursor" aria-hidden="true"></span></div>
+      </div>
+    </aside>
+  </section>
 
-	<div class="container animate__animated animate__slideInLeft">
-        <div class="links">
-            <a title="LinkedIn" href="https://www.linkedin.com/in/allan-cordeiro-1aa171172/" target="_blank" rel="noopener noreferrer">
-                <img class="social-icon" alt="LinkedIn" src="linkedin.png"/>
-            </a>
-            <a title="Github" href="https://github.com/AllanBR97" target="_blank" rel="noopener noreferrer">
-                <img class="social-icon" alt="GitHub" src="github.png"/>
-            </a>
-            <a title="Contato" href="contact.html">
-                <img class="social-icon" alt="Contato" src="email.png"/>
-            </a>
-            <a title="Blog" href="https://pc-rulez.blogspot.com/" target="_blank" rel="noopener noreferrer">
-                <img class="social-icon" alt="Blogger" src="blogger.png"/>
-            </a>
-        </div>
-		<div class="information">Olá, meu nome é Allan Cordeiro, tenho <script>document.write(calculateAge(new Date(1997, 8, 2)))</script> anos,
-            sou de Curitiba e formado em Análise e Desenvolvimento de Sistemas na Uninter.</div>
-        <div class="information">Minhas áreas de conhecimento são linguagem C, um pouco de C# e um pouco de Docker (já gerenciei meu próprio servidor caseiro baseado em Docker). Atualmente aprendendo o básico de frontend, banco de dados e Node.js, mas tenho facilidade em aprender qualquer coisa relacionada à tecnologia.</div>
-        <div class="information">Este site utiliza Bootstrap e <a href="https://formspree.io" style="color: yellowgreen" target="_blank" rel="noopener noreferrer">Formspree</a>. Também tenho um blog sobre jogos antigos, gosto muito de escrever.</div>
-        <div class="information">Agradeço a visita!</div>
-	</div>
-</body>
-</html>
+  <section class="section" aria-labelledby="destaques">
+    <div class="section-heading"><h2 id="destaques">01. O que me interessa</h2><span class="eyebrow">áreas de exploração</span></div>
+    <div class="grid">
+      <article class="card"><div class="card-top"><span class="index">01 / GAMES</span><span class="status">EM EXPLORAÇÃO</span></div><h3>Desenvolvimento de jogos</h3><p>Jogos 2D, mecânicas, física, arquitetura e experimentos com diferentes engines e bibliotecas.</p><div class="tags"><span class="tag">C++</span><span class="tag">SFML</span><span class="tag">Godot</span><span class="tag">Raylib</span></div></article>
+      <article class="card"><div class="card-top"><span class="index">02 / CODE</span><span class="status">APRENDIZADO CONTÍNUO</span></div><h3>Programação e sistemas</h3><p>Exploração de linguagens, interpretadores, redes, ferramentas e funcionamento de sistemas.</p><div class="tags"><span class="tag">C</span><span class="tag">C++</span><span class="tag">Go</span><span class="tag">Docker</span></div></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><h2>02. Tecnologias</h2><a href="sobre.html">Mais sobre mim ↗</a></div>
+    <div class="skills"><span class="skill">C</span><span class="skill">C++</span><span class="skill">C#</span><span class="skill">Docker</span><span class="skill">HTML & CSS</span><span class="skill">JavaScript</span><span class="skill">Node.js</span><span class="skill">Godot</span><span class="skill">SFML</span><span class="skill">Raylib</span></div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><h2>03. Fora do código</h2><a href="escritos.html">Visitar escritos ↗</a></div>
+    <div class="card"><h3>Jogos antigos, ideias e escrita</h3><p>Também gosto de escrever sobre jogos antigos e preservar um pouco da história dos videogames no meu blog.</p><a href="https://pc-rulez.blogspot.com/" target="_blank" rel="noopener noreferrer">Acessar o blog →</a></div>
+  </section>
+</main>
+<footer class="site-footer"><div class="footer-inner">
+  <span>© <span id="year">2026</span> Allan Cordeiro. Feito com curiosidade e código.</span>
+  <div class="socials">
+    <a href="https://github.com/AllanBR97" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://www.linkedin.com/in/allan-cordeiro-1aa171172/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://pc-rulez.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog</a>
+  </div>
+</div></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body></html>
